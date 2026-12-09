@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" modified="2026-12-09T00:00:00.000Z" agent="GitHub Copilot" version="24.7.17">
+  <diagram id="vnet-peering-template" name="Azure VNet Peering">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Microsoft Azure&lt;br&gt;Subscription: &lt;CONFIRM&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1020" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="VNet A&lt;br&gt;&lt;b&gt;&lt;VNET-A-NAME&gt;&lt;/b&gt;&lt;br&gt;CIDR: &lt;VNET-A-CIDR&gt;&lt;br&gt;Region: &lt;REGION-A&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;verticalAlign=top;spacingTop=16;" vertex="1" parent="1">
+          <mxGeometry x="100" y="150" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Subnet A&lt;br&gt;&lt;SUBNET-A-NAME&gt; / &lt;SUBNET-A-CIDR&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="140" y="250" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="VM A&lt;br&gt;&lt;VM-A-NAME&gt;&lt;br&gt;Private IP: &lt;VM-A-PRIVATE-IP&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="180" y="350" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="VNet B&lt;br&gt;&lt;b&gt;&lt;VNET-B-NAME&gt;&lt;/b&gt;&lt;br&gt;CIDR: &lt;VNET-B-CIDR&gt;&lt;br&gt;Region: &lt;REGION-B&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;verticalAlign=top;spacingTop=16;" vertex="1" parent="1">
+          <mxGeometry x="640" y="150" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Subnet B&lt;br&gt;&lt;SUBNET-B-NAME&gt; / &lt;SUBNET-B-CIDR&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="680" y="250" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="VM B&lt;br&gt;&lt;VM-B-NAME&gt;&lt;br&gt;Private IP: &lt;VM-B-PRIVATE-IP&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="720" y="350" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;PEERING-A-TO-B&gt;&lt;br&gt;Status: &lt;CONFIRM&gt;" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#6c8ebf;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="3" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;PEERING-B-TO-A&gt;&lt;br&gt;Status: &lt;CONFIRM&gt;" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#82b366;exitX=0;exitY=0.65;entryX=1;entryY=0.65;" edge="1" parent="1" source="6" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Private Azure network connectivity&lt;br&gt;NSGs and Windows Firewall still control traffic" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400" y="500" width="300" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
